@@ -2834,3 +2834,39 @@ html:not(.js) .fade-in {
         -webkit-hyphens: manual;
     }
 }
+
+/* ===== Future Lab: the guiding question runs the full width of the page
+   (28 Nov 2026). Set in the heading serif so it reads as the lab's
+   question rather than a grey subtitle. ===== */
+#future-lab .section-subtitle {
+    max-width: none;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.3rem, 2.05vw, 1.75rem);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.3;
+    color: var(--dark);
+    text-wrap: pretty;
+    margin-top: 8px;
+    margin-bottom: 48px;
+}
+
+/* Latest commentary figure: shown whole (it was cropped to 4:3) and larger */
+.latest-callout {
+    grid-template-columns: minmax(0, 300px) 1fr;
+}
+.latest-thumb {
+    aspect-ratio: auto;
+}
+.latest-thumb img {
+    height: auto;
+    object-fit: contain;
+}
+@media (max-width: 640px) {
+    .latest-callout {
+        grid-template-columns: 1fr;
+    }
+    .latest-thumb {
+        max-width: none;
+    }
+}
