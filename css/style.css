@@ -2870,3 +2870,73 @@ html:not(.js) .fade-in {
         max-width: none;
     }
 }
+
+/* =====================================================================
+   Layout ideas from the 28 Nov mock-up (desktop and tablet only; the
+   phone layout above is unchanged)
+   ===================================================================== */
+
+/* Phosphate card: text on the left, diagram beside it; the takeaway
+   and the footer run across the full card */
+@media (min-width: 900px) {
+    #research .research-row:first-child {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+        column-gap: 36px;
+        align-items: start;
+    }
+    #research .research-row:first-child > * {
+        grid-column: 1;
+    }
+    #research .research-row:first-child .abstract-figure {
+        grid-column: 2;
+        grid-row: 1 / span 3;
+        align-self: center;
+        margin: 0;
+    }
+    #research .research-row:first-child :is(.key-takeaway, .research-row-footer) {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Legumes strip: four photographs instead of small circles */
+@media (min-width: 641px) {
+    .hero-stats .crop-strip-label {
+        max-width: 1240px;
+        margin: 0 auto 22px;
+        padding: 0 24px;
+        text-align: left;
+        font-family: 'Playfair Display', serif;
+        font-size: clamp(1.5rem, 2.4vw, 2rem);
+        font-weight: 600;
+        text-transform: none;
+        letter-spacing: 0;
+        color: #fff;
+    }
+    .hero-stats .stats-grid-crops {
+        max-width: 1240px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+    }
+    .hero-stats .stat-crop {
+        text-align: left;
+    }
+    .hero-stats .stat-crop img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        border: 0;
+        border-radius: 2px;
+        box-shadow: none;
+        margin: 0 0 10px;
+    }
+}
+
+/* Latest commentary: figure and text share the box equally */
+@media (min-width: 641px) {
+    .latest-callout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 28px;
+    }
+}
