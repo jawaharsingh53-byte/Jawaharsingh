@@ -2115,6 +2115,7 @@ a.card-tag-link:hover {
 .stats-grid-crops { max-width: 880px; margin-left: auto; margin-right: auto; gap: 24px; }
 .stat-crop picture, .stat-crop img { display: block; }
 .stat-crop img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin: 0 auto 12px; border: 3px solid rgba(255,255,255,0.18); box-shadow: 0 4px 14px rgba(0,0,0,0.35); }
+.hero-stats .stat-crop img { background-color: #e2e8df; }
 .stat-crop .stat-label { display: block; color: #fff; letter-spacing: 0.5px; text-transform: none; font-size: 0.95rem; font-weight: 600; }
 .stat-latin { display: block; font-style: italic; font-size: 0.78rem; color: rgba(255,255,255,0.6); margin-top: 2px; }
 @media (max-width: 640px) { .stats-grid-crops { grid-template-columns: repeat(2, 1fr); gap: 20px; } .stat-crop img { width: 80px; height: 80px; } }
